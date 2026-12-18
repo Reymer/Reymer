@@ -1,7 +1,4 @@
 # 嗨，我是 Extra 👋
-
-[English](https://github.com/Extra) | **中文**
-
 ---
 
 ## 工作經歷
