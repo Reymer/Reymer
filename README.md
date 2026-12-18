@@ -1,83 +1,85 @@
-# Hi, I'm Extra 👋
+# 嗨，我是 Extra 👋
+
+[English](https://github.com/Extra) | **中文**
 
 ---
 
-## Experience
+## 工作經歷
 
-### YUNHE Technology (Taiwan) Co., Ltd. · 3 yrs
+### 允和科技股份有限公司 · 3 年
 
-**Software Engineer | Systems Engineer**　`Feb 2026 – Oct 2026` · Kaohsiung, Taiwan · Hybrid
+**軟體工程師 | 系統工程師**　`2026.02 – 2026.10` · 高雄 · 混合辦公
 
-- Address real-world field issues and provide technical support.
-- Develop system-level debugging and troubleshooting skills.
-- Ability to rapidly isolate cross-layer issues (hardware, network, and software).
+- 處理現場實際問題並提供技術支援
+- 培養系統層級的除錯與故障排除能力
+- 能快速定位跨層問題（硬體、網路、軟體）
 
-**Resident R&D Engineer | Firefighting 5G Advanced Application Site (National-Level Project)**　`Jul 2025 – Jan 2026` · Nantou Fire Training Center · Hybrid
+**駐點研發工程師 | 消防 5G 進階應用場域（國家級計畫）**　`2025.07 – 2026.01` · 南投消防訓練中心 · 混合辦公
 
-- Responsible for system maintenance, operations, and architectural optimization of a national-level 5G smart firefighting training facility.
-- Analyzed and resolved structural issues within highly unstable systems.
-- Developed system models and continuously improved overall architecture and stability.
-- Provided technical support for high-stakes environments (including inspections by senior officials and demonstration scenarios).
+- 負責國家級 5G 智慧消防訓練場域的系統維護、營運與架構優化
+- 分析並解決高度不穩定系統中的結構性問題
+- 建立系統模型，持續改善整體架構與穩定性
+- 於高壓場合（包含長官視察與展示情境）提供技術支援
 
-**Software Engineer**　`Nov 2023 – Jun 2025` · Kaohsiung, Taiwan · On-site
+**軟體工程師**　`2023.11 – 2025.06` · 高雄 · 實體辦公
 
-- XR / VR Integration (Unity, OpenXR)
-- Networking & Data Pipeline (TCP/IP, WebSocket, RTSP)
+- XR / VR 整合（Unity、OpenXR）
+- 網路與資料傳輸（TCP/IP、WebSocket、RTSP）
 
-### ITRI — Electronic and Optoelectronic System Research Laboratories
+### 工研院電光所
 
-**Unity Software Engineer (Intern)**　`Mar 2023 – Aug 2023` · Kaohsiung, Taiwan · On-site
+**Unity 軟體工程師（實習）**　`2023.03 – 2023.08` · 高雄 · 實體辦公
 
-- Participated in Unity project development and application implementation.
+- 參與 Unity 專案開發與應用實作
 
 ---
 
-## Projects
+## 參與專案計畫
 
-**Pingtung National Museum of Marine Biology and Aquarium – Video Streaming Platform**　`Oct 2024 – Feb 2025`
+**屏東海生館 — 影像串流平台**　`2024.10 – 2025.02`
 
-1. Establish a multi-screen video streaming display system to support real-time monitoring in the control room.
-2. Design the video data streaming and display control logic.
-3. Optimize system performance and stability to ensure real-time display quality.
+1. 建置多螢幕影像串流顯示系統，支援控制室即時監控
+2. 設計影像資料串流與顯示控制邏輯
+3. 優化系統效能與穩定性，確保即時顯示品質
 
-**EdgeLink: IoT Edge Gateway System**　`Oct 2024`
+**EdgeLink：IoT 邊緣閘道系統**　`2024.10`
 
-1. Designed and implemented an Edge Gateway system to address data integration and distribution challenges between multiple IoT devices and clients.
-2. Established a TCP-based architecture for multi-source ingestion and fan-out distribution, supporting real-time connectivity for multiple devices and stable data forwarding.
-3. Designed connection management and data routing mechanisms to handle persistent connections and multi-client synchronization issues.
-4. Built a scalable data pipeline architecture to reduce backend system coupling and enhance overall stability.
+1. 設計並實作邊緣閘道（Edge Gateway）系統，解決多台 IoT 裝置與多個用戶端之間的資料整合與分發問題
+2. 建立以 TCP 為基礎的多來源匯入、多端分發（fan-out）架構，支援多台裝置即時連線與穩定的資料轉發
+3. 設計連線管理與資料路由機制，處理長連線與多用戶端同步問題
+4. 打造可擴充的資料管線架構，降低後端系統耦合並提升整體穩定性
 
-**Large-scale VR Training Facility – Nantou Firefighting Training Center**　`Jun 2023 – Jun 2024`
+**大型 VR 訓練場域 — 南投消防訓練中心**　`2023.06 – 2024.06`
 
-1. Participated in the development of a national-level multi-user VR training system (supporting simultaneous training for up to 20 users).
-2. Integrated motion capture, 5G communication, and XR technologies to enable low-latency, multi-user interaction.
-3. Responsible for system integration and performance optimization, resolving cross-layer issues across network, hardware, and software.
+1. 參與國家級多人 VR 訓練系統開發（最多支援 20 人同時訓練）
+2. 整合動作捕捉、5G 通訊與 XR 技術，實現低延遲的多人互動
+3. 負責系統整合與效能優化，解決網路、硬體、軟體之間的跨層問題
 
-**VR Training System Integration (Firefighting Meow-zi)**　`Apr 2024 – May 2024`
+**VR 訓練系統整合（消防喵子）**　`2024.04 – 2024.05`
 
-1. Design an integration solution for physical equipment and the VR system.
-2. Establish a synchronization mechanism between physical operations and the virtual environment.
-3. Implement real-world-to-virtual mapping to enhance training realism.
+1. 設計實體設備與 VR 系統的整合方案
+2. 建立實體操作與虛擬環境之間的同步機制
+3. 實作虛實映射，提升訓練真實感
 
-**Multi-stage Electromagnetic Coil Accelerator**　`Mar 2022 – May 2023`
+**多級電磁線圈加速器**　`2022.03 – 2023.05`
 
-1. Designed and implemented a multi-stage electromagnetic coil acceleration system to enhance firing rate and efficiency.
-2. Developed high-current pulse drive circuitry (MOSFET/IGBT) to achieve precise timing control for energization.
-3. Developed firmware (MCU) to manage coil triggering, synchronization, and safety mechanisms.
-4. Conducted testing and optimization of electromagnetic fields and energy conversion efficiency (timing and efficiency tuning).
-5. Executed comprehensive system integration (hardware, firmware, and control logic).
+1. 設計並實作多級電磁線圈加速系統，提升發射速率與效率
+2. 開發大電流脈衝驅動電路（MOSFET/IGBT），精準控制通電時序
+3. 開發韌體（MCU），管理線圈觸發、同步與安全機制
+4. 進行電磁場與能量轉換效率的測試與優化（時序與效率調校）
+5. 完成硬體、韌體與控制邏輯的整體系統整合
 
 ---
 
 ## Tech Stack
 
-**Firmware / Hardware**
+**韌體 / 硬體**
 
 ![Arduino](https://img.shields.io/badge/Arduino-00979D?style=for-the-badge&logo=arduino&logoColor=white)
 ![ESP32](https://img.shields.io/badge/ESP32-E7352C?style=for-the-badge&logo=espressif&logoColor=white)
 ![Raspberry Pi](https://img.shields.io/badge/Raspberry%20Pi-A22846?style=for-the-badge&logo=raspberrypi&logoColor=white)
 
-**Languages / Frameworks**
+**語言 / 應用**
 
 ![C++](https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)
 ![C#](https://img.shields.io/badge/C%23-512BD4?style=for-the-badge&logo=dotnet&logoColor=white)
@@ -87,7 +89,7 @@
 ![Unity](https://img.shields.io/badge/Unity-000000?style=for-the-badge&logo=unity&logoColor=white)
 ![WebRTC](https://img.shields.io/badge/WebRTC-333333?style=for-the-badge&logo=webrtc&logoColor=white)
 
-**Databases**
+**資料庫**
 
 ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
@@ -95,32 +97,31 @@
 ![SQLite](https://img.shields.io/badge/SQLite-003B57?style=for-the-badge&logo=sqlite&logoColor=white)
 ![Redis](https://img.shields.io/badge/Redis-DC382D?style=for-the-badge&logo=redis&logoColor=white)
 
-**Cloud / DevOps**
+**雲端 / DevOps**
 
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
 ![AWS](https://img.shields.io/badge/AWS-FF9900?style=for-the-badge)
 ![GCP](https://img.shields.io/badge/GCP-4285F4?style=for-the-badge&logo=googlecloud&logoColor=white)
 
-**AI & Engineering**
+**AI 與工程方法**
 
-- Local AI model deployment
-- AI workflow design
-- AI agent development
-- AIOps agents for system operations
-- Software design methodologies
+- 本地 AI 模型部署
+- AI 工作流設計
+- AI Agent 開發
+- 維運智慧體（AIOps）
+- 軟體設計方法
 
 ---
 
-## Open Source
+## 開源專案
 
 ### EdgeLink Server
 
-A lightweight IoT protocol bridge server that streams ESP32 / Arduino data directly into Unity.
+輕量 IoT 協議橋接伺服器，讓 ESP32 / Arduino 資料直接傳到 Unity。
 
-- Multi-port TCP / UDP management
-- Custom mask-based protocol parsing
-- Browser-based web management UI
-- Unity UPM SDK with device disconnection detection
+- TCP / UDP 多 Port 管理
+- 自訂 Mask 協議解析
+- 瀏覽器 Web 管理介面
+- Unity UPM SDK，支援設備斷線偵測
 
 [![EdgeLink-Server](https://img.shields.io/badge/EdgeLink--Server-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Extra/EdgeLink-Server)
-```
