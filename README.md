@@ -1,35 +1,83 @@
-<h1>嗨，我是 Extra 👋</h1>
+# Hi, I'm Extra 👋
 
 ---
 
-## 工作經歷
+## Experience
 
-- **允和科技股份有限公司** — 系統工程師 & 系統架構師
-- **工研院電光所** — 軟體工程師
+### YUNHE Technology (Taiwan) Co., Ltd. · 3 yrs
+
+**Software Engineer | Systems Engineer**　`Feb 2026 – Oct 2026` · Kaohsiung, Taiwan · Hybrid
+
+- Address real-world field issues and provide technical support.
+- Develop system-level debugging and troubleshooting skills.
+- Ability to rapidly isolate cross-layer issues (hardware, network, and software).
+
+**Resident R&D Engineer | Firefighting 5G Advanced Application Site (National-Level Project)**　`Jul 2025 – Jan 2026` · Nantou Fire Training Center · Hybrid
+
+- Responsible for system maintenance, operations, and architectural optimization of a national-level 5G smart firefighting training facility.
+- Analyzed and resolved structural issues within highly unstable systems.
+- Developed system models and continuously improved overall architecture and stability.
+- Provided technical support for high-stakes environments (including inspections by senior officials and demonstration scenarios).
+
+**Software Engineer**　`Nov 2023 – Jun 2025` · Kaohsiung, Taiwan · On-site
+
+- XR / VR Integration (Unity, OpenXR)
+- Networking & Data Pipeline (TCP/IP, WebSocket, RTSP)
+
+### ITRI — Electronic and Optoelectronic System Research Laboratories
+
+**Unity Software Engineer (Intern)**　`Mar 2023 – Aug 2023` · Kaohsiung, Taiwan · On-site
+
+- Participated in Unity project development and application implementation.
 
 ---
 
-## 參與專案計畫
+## Projects
 
-- 5G 場域計畫 — 智慧防災教育整合建置案（南投消防訓練中心）
-- 5G 場域計畫 — 智慧防災教育整合維運案（技術負責人）
-- 影像整合平台（南投消防訓練中心）
-- 圓台（南投消防訓練中心）
-- 水下即時影像沉浸式整合系統建置案（屏東海生館）
-- IoT 訊息轉發伺服器
-- VR 端子訓練
+**Pingtung National Museum of Marine Biology and Aquarium – Video Streaming Platform**　`Oct 2024 – Feb 2025`
+
+1. Establish a multi-screen video streaming display system to support real-time monitoring in the control room.
+2. Design the video data streaming and display control logic.
+3. Optimize system performance and stability to ensure real-time display quality.
+
+**EdgeLink: IoT Edge Gateway System**　`Oct 2024`
+
+1. Designed and implemented an Edge Gateway system to address data integration and distribution challenges between multiple IoT devices and clients.
+2. Established a TCP-based architecture for multi-source ingestion and fan-out distribution, supporting real-time connectivity for multiple devices and stable data forwarding.
+3. Designed connection management and data routing mechanisms to handle persistent connections and multi-client synchronization issues.
+4. Built a scalable data pipeline architecture to reduce backend system coupling and enhance overall stability.
+
+**Large-scale VR Training Facility – Nantou Firefighting Training Center**　`Jun 2023 – Jun 2024`
+
+1. Participated in the development of a national-level multi-user VR training system (supporting simultaneous training for up to 20 users).
+2. Integrated motion capture, 5G communication, and XR technologies to enable low-latency, multi-user interaction.
+3. Responsible for system integration and performance optimization, resolving cross-layer issues across network, hardware, and software.
+
+**VR Training System Integration (Firefighting Meow-zi)**　`Apr 2024 – May 2024`
+
+1. Design an integration solution for physical equipment and the VR system.
+2. Establish a synchronization mechanism between physical operations and the virtual environment.
+3. Implement real-world-to-virtual mapping to enhance training realism.
+
+**Multi-stage Electromagnetic Coil Accelerator**　`Mar 2022 – May 2023`
+
+1. Designed and implemented a multi-stage electromagnetic coil acceleration system to enhance firing rate and efficiency.
+2. Developed high-current pulse drive circuitry (MOSFET/IGBT) to achieve precise timing control for energization.
+3. Developed firmware (MCU) to manage coil triggering, synchronization, and safety mechanisms.
+4. Conducted testing and optimization of electromagnetic fields and energy conversion efficiency (timing and efficiency tuning).
+5. Executed comprehensive system integration (hardware, firmware, and control logic).
 
 ---
 
 ## Tech Stack
 
-**韌體 / 硬體**
+**Firmware / Hardware**
 
 ![Arduino](https://img.shields.io/badge/Arduino-00979D?style=for-the-badge&logo=arduino&logoColor=white)
 ![ESP32](https://img.shields.io/badge/ESP32-E7352C?style=for-the-badge&logo=espressif&logoColor=white)
-![Raspberry Pi](https://img.shields.io/badge/Raspberry_Pi-A22846?style=for-the-badge&logo=raspberrypi&logoColor=white)
+![Raspberry Pi](https://img.shields.io/badge/Raspberry%20Pi-A22846?style=for-the-badge&logo=raspberrypi&logoColor=white)
 
-**語言 / 應用**
+**Languages / Frameworks**
 
 ![C++](https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)
 ![C#](https://img.shields.io/badge/C%23-512BD4?style=for-the-badge&logo=dotnet&logoColor=white)
@@ -41,15 +89,6 @@
 
 ---
 
-## 開源專案
+## Open Source
 
 ### EdgeLink Server
-輕量 IoT 協議橋接伺服器，讓 ESP32 / Arduino 資料直接傳到 Unity。
-
-- TCP / UDP 多 Port 管理
-- 自訂 Mask 協議解析
-- 瀏覽器 Web 管理介面
-- Unity UPM SDK，支援設備斷線偵測
-
-[![EdgeLink](https://img.shields.io/badge/EdgeLink--Server-181717?style=for-the-badge&logo=github)](https://github.com/Reymer/EdgeLink-Server)
-
