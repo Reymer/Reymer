@@ -1,4 +1,28 @@
 # 嗨，我是 Extra 👋
+
+[English](https://github.com/Extra) | **中文**
+
+---
+
+## 我的產品
+
+### [CityShield](https://cityshield.extarvision.com/) — 災害應變演練平台
+
+**消防演練，直接在真實街區上進行。** 給一個地址，CityShield 用國土測繪中心的建物、數值地形、道路與台水消防栓圖資，建出那一塊街區的 3D 場景。教官在上面排情境，隊員多人連線演練。
+
+[![CityShield](https://cityshield.extarvision.com/images/og-preview.jpg)](https://cityshield.extarvision.com/)
+
+- **真實街區 3D 場景** — 從公開圖資取回地形、建物、道路與水系，消防栓、號誌與電線桿都擺在真實位置
+- **AI 生成情境腳本** — 地址、現場照片、影片或新聞報導 → 情境初稿，照 SOP 排任務與出動編組，可逐項修改
+- **多人連線演練** — 開房或加入房間，空著的席位由 AI 隊員照 SOP 補上，也能用上帝視角看全場
+- **演練結束立即講評** — 依身分計分、標記逾期，事件時間軸精確到秒；可自由運鏡或鎖定任一隊員視角回放
+- **火災模擬** — 以美國 NIST 的 CFAST 區域火災模型，整棟逐間計算延燒與煙層
+- **無人機即時同步** — DJI 無人機的遙測與 720p／30 fps 影像即時帶進 3D 街區，每趟飛行都錄下來可回放
+
+**災害類型：** 火災、水災、地震、化學災害、建築倒塌 · **執行平台：** Windows 10 / 11 桌上型應用程式；伺服器自架（Docker）
+
+[![Website](https://img.shields.io/badge/Website-cityshield.extarvision.com-4DB6A4?style=for-the-badge)](https://cityshield.extarvision.com/)
+
 ---
 
 ## 工作經歷
