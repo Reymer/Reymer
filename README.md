@@ -1,6 +1,3 @@
-這是 `C:\Users\User\Desktop\README.md` 目前的完整內容，可以直接複製：
-
-```markdown
 # Hi, I'm Extra 👋
 
 ---
