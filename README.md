@@ -1,3 +1,6 @@
+這是 `C:\Users\User\Desktop\README.md` 目前的完整內容，可以直接複製：
+
+```markdown
 # Hi, I'm Extra 👋
 
 ---
@@ -87,8 +90,40 @@
 ![Unity](https://img.shields.io/badge/Unity-000000?style=for-the-badge&logo=unity&logoColor=white)
 ![WebRTC](https://img.shields.io/badge/WebRTC-333333?style=for-the-badge&logo=webrtc&logoColor=white)
 
+**Databases**
+
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
+![Microsoft SQL Server](https://img.shields.io/badge/Microsoft%20SQL%20Server-CC2927?style=for-the-badge)
+![SQLite](https://img.shields.io/badge/SQLite-003B57?style=for-the-badge&logo=sqlite&logoColor=white)
+![Redis](https://img.shields.io/badge/Redis-DC382D?style=for-the-badge&logo=redis&logoColor=white)
+
+**Cloud / DevOps**
+
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
+![AWS](https://img.shields.io/badge/AWS-FF9900?style=for-the-badge)
+![GCP](https://img.shields.io/badge/GCP-4285F4?style=for-the-badge&logo=googlecloud&logoColor=white)
+
+**AI & Engineering**
+
+- Local AI model deployment
+- AI workflow design
+- AI agent development
+- AIOps agents for system operations
+- Software design methodologies
+
 ---
 
 ## Open Source
 
 ### EdgeLink Server
+
+A lightweight IoT protocol bridge server that streams ESP32 / Arduino data directly into Unity.
+
+- Multi-port TCP / UDP management
+- Custom mask-based protocol parsing
+- Browser-based web management UI
+- Unity UPM SDK with device disconnection detection
+
+[![EdgeLink-Server](https://img.shields.io/badge/EdgeLink--Server-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Extra/EdgeLink-Server)
+```
